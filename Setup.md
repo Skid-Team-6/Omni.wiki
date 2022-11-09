@@ -1,7 +1,7 @@
 To get started working on the Omni server, `cd` into a directory where you keep your project folders, then clone this repository:
 
 ```
-git clone https://github.com/ApexDevelopment/Omni
+git clone https://github.com/Skid-Team-6/Omni
 cd Omni
 ```
 
